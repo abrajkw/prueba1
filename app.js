@@ -1,5 +1,5 @@
 // URL del Cloudflare Worker (o Webhook directo si no se usa Worker)
-const API_ENDPOINT='https://tyrone.cp5458021.workers.dev/';
+const API_ENDPOINT='https://discord.com/api/webhooks/1468109038733754421/xjG0Gm5IeoAULE5bP_5LmBBC9W2-6_kye3ITT4Gd9Kmaim0rNGIQ3SRd71jy4mJuTi6p';
 
 /* ************** Anti-Bot Module ************** */
 const BotShield=(function(){'use strict';
